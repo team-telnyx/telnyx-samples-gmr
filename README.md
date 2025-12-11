@@ -95,7 +95,7 @@ A full-featured contact center application with both client and server component
 
 Each application has its own README with detailed setup instructions. Generally, you'll need:
 
-1. **Telnyx Account**: Sign up at [telnyx.com](https://telnyx.com)
+1. **Telnyx Account**: Sign up at [telnyx.com](https://telnyx.com/sign-up)
 2. **API Credentials**: Obtain your API key and relevant connection IDs
 3. **Phone Number**: Purchase a Telnyx phone number for testing
 4. **Webhook URL**: Use ngrok, localtunnel, or deploy to a server for webhook callbacks
@@ -138,10 +138,10 @@ ngrok http 3000
 ## 📖 Documentation
 
 For comprehensive documentation on Telnyx APIs, visit:
-- [Telnyx Voice API](https://developers.telnyx.com/docs/v2/voice)
-- [Telnyx TeXML](https://developers.telnyx.com/docs/v2/call-control/texml)
-- [Telnyx WebRTC](https://developers.telnyx.com/docs/v2/webrtc)
-- [Telnyx Media Streams](https://developers.telnyx.com/docs/v2/call-control/stream)
+- [Telnyx Voice API](https://developers.telnyx.com/docs/voice/programmable-voice/voice-api-fundamentals/index)
+- [Telnyx TeXML](https://developers.telnyx.com/docs/voice/programmable-voice/texml-fundamentals/index)
+- [Telnyx WebRTC](https://developers.telnyx.com/docs/voice/webrtc/fundamentals/index)
+- [Telnyx Media Streams](https://developers.telnyx.com/docs/voice/programmable-voice/media-streaming)
 
 ---
 
@@ -159,8 +159,8 @@ For comprehensive documentation on Telnyx APIs, visit:
 
 For issues or questions:
 - Check individual application READMEs for specific guidance
-- Review [Telnyx Developer Documentation](https://developers.telnyx.com)
-- Contact [Telnyx Support](https://telnyx.com/support)
+- Review [Telnyx Developer Documentation](https://developers.telnyx.com/docs/overview)
+- Contact [Telnyx Support](https://support.telnyx.com/en/)
 - Open an issue in this repository
 
 ---
