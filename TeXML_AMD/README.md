@@ -159,9 +159,9 @@ Premium Answering Machine Detection: $0.005 per call leg
 
 ## Resources
 
-- [Telnyx TeXML AMD Documentation](https://developers.telnyx.com/docs/voice/programmable-voice/texml-answering-machine)
-- [Initiate TeXML Call API](https://developers.telnyx.com/api/call-scripting/initiate-texml-call)
-- [TeXML Response Overview](https://developers.telnyx.com/docs/voice/programmable-voice/texml-translator)
+- [Telnyx TeXML AMD Documentation](https://developers.telnyx.com/docs/voice/programmable-voice/answering-machine-detection)
+- [Initiate TeXML Call API](https://developers.telnyx.com/api-reference/texml-rest-commands/initiate-an-outbound-call)
+- [TeXML Response Overview](https://developers.telnyx.com/docs/voice/programmable-voice/texml-verbs/dial/index)
 
 ## Troubleshooting
 

@@ -62,7 +62,7 @@ mkcert localhost 127.0.0.1 ::1
 ### 1. Telnyx Account
 You'll need a Telnyx account for WebRTC functionality:
 
-1. Sign up at [telnyx.com](https://telnyx.com)
+1. Sign up at [telnyx.com](https://telnyx.com/sign-up)
 2. Create a WebRTC application
 3. Get your API credentials:
    - API Key

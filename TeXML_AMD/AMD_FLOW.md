@@ -216,6 +216,6 @@ Ensures we receive the AMD event notification.
 
 ## References
 
-- [TeXML Update Call API](https://developers.telnyx.com/api/call-scripting/update-texml-call)
-- [TeXML AMD Documentation](https://developers.telnyx.com/docs/voice/programmable-voice/texml-answering-machine)
-- [TeXML Instruction Fetching](https://developers.telnyx.com/docs/voice/programmable-voice/texml-instruction-fetching)
+- [TeXML Update Call API](https://developers.telnyx.com/api-reference/texml-rest-commands/update-call)
+- [TeXML AMD Documentation](https://developers.telnyx.com/docs/voice/programmable-voice/answering-machine-detection)
+- [TeXML Instruction Fetching](https://developers.telnyx.com/docs/voice/programmable-voice/texml-instruction-fetching/index#texml-instruction-fetching)

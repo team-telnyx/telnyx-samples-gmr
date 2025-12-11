@@ -15,15 +15,15 @@ Sample application demonstrating PBX Type Functionality w/ Extension to Extensio
 
 You will need to set up:
 
-- [Telnyx Account](https://telnyx.com/sign-up?utm_source=referral&utm_medium=github_referral&utm_campaign=cross-site-link)
+- [Telnyx Account](https://telnyx.com/sign-up)
 - [Telnyx Phone Number](https://portal.telnyx.com/#/app/numbers/my-numbers?utm_source=referral&utm_medium=github_referral&utm_campaign=cross-site-link) enabled with:
-- [Telnyx TeXML Application](https://developers.telnyx.com/docs/voice/programmable-voice/texml-setup)
+- [Telnyx TeXML Application](https://developers.telnyx.com/docs/voice/programmable-voice/texml-fundamentals)
 - [Telnyx Outbound Voice Profile](https://portal.telnyx.com/#/app/outbound-profiles?utm_source=referral&utm_medium=github_referral&utm_campaign=cross-site-link)
 - [Telnyx SIP Connection (Credentials)](https://portal.telnyx.com/#/app/connections)
     - The Configuration of your SIP Connections, and the Device's configuration will require additional settings:
     - On your SIP device or application, set your server/register to be {voiceappsubdomain}.sip.telnyx.com - dont worry we'll still handle the registration.
-- Ability to receive webhooks (with something like [ngrok](https://developers.telnyx.com/docs/development?utm_source=referral&utm_medium=github_referral&utm_campaign=cross-site-link#ngrok-setup))
-- [Node & NPM](https://developers.telnyx.com/docs/development?lang=node&utm_source=referral&utm_medium=github_referral&utm_campaign=cross-site-link#developer-setup) installed
+- Ability to receive webhooks (with something like [ngrok](https://ngrok.com/))
+- [Node & NPM](https://developers.telnyx.com/development/sdk/node) installed
 
 ## What you can do
 
@@ -80,7 +80,7 @@ Run the following commands to get started
 
 ```bash
 # Clone the repository
-git clone https://github.com/team-telnyx/demo-node-telnyx.git
+
 
 # Install dependencies from the root directory
 cd express-pbx && npm install
@@ -94,7 +94,7 @@ Adding `app.use(express.urlencoded({ extended: true }));` to the application all
 
 ### Ngrok
 
-This application is served on the port defined in the runtime environment (or in the `.env` file). Be sure to launch [ngrok](https://developers.telnyx.com/docs/development?utm_source=referral&utm_medium=github_referral&utm_campaign=cross-site-link#ngrok-setup) for that port
+This application is served on the port defined in the runtime environment (or in the `.env` file). Be sure to launch ngrok for that port
 
 ```
 ./ngrok http 8000
@@ -152,7 +152,7 @@ npm run texml:dev
 
 When you are able to run the server locally, the final step involves making your application accessible from the internet. So far, we've set up a local web server. This is typically not accessible from the public internet, making testing inbound requests to web applications difficult.
 
-The best workaround is a tunneling service. They come with client software that runs on your computer and opens an outgoing permanent connection to a publicly available server in a data center. Then, they assign a public URL (typically on a random or custom subdomain) on that server to your account. The public server acts as a proxy that accepts incoming connections to your URL, forwards (tunnels) them through the already established connection and sends them to the local web server as if they originated from the same machine. The most popular tunneling tool is `ngrok`. Check out the [ngrok setup](https://developers.telnyx.com/docs/development#ngrok-setup) walkthrough to set it up on your computer and start receiving webhooks from inbound messages to your newly created application.
+The best workaround is a tunneling service. They come with client software that runs on your computer and opens an outgoing permanent connection to a publicly available server in a data center. Then, they assign a public URL (typically on a random or custom subdomain) on that server to your account. The public server acts as a proxy that accepts incoming connections to your URL, forwards (tunnels) them through the already established connection and sends them to the local web server as if they originated from the same machine. The most popular tunneling tool is `ngrok`. Check out the [ngrok setup](https://developers.telnyx.com/development/development-tools/ngrok-setup) walkthrough to set it up on your computer and start receiving webhooks from inbound messages to your newly created application.
 
 Once you've set up `ngrok` or another tunneling service you can add the public proxy URL to your Inbound Settings in the Mission Control Portal. To do this, click the edit symbol [✎] next to your [TeXML Applications](https://portal.telnyx.com/#/app/call-control/texml). In the "Inbound Settings" > "Webhook URL" field, paste the forwarding address from ngrok into the Webhook URL field. Add `texml/inbound` to the end of the URL to direct the request to the webhook endpoint in your server.
 
